@@ -8,3 +8,6 @@ Sections:
 * [Writing](https://write.handbuch.io/document/382/)
 * [Typesetting design and exporting](https://write.handbuch.io/document/385/)
 * [Glossary](https://write.handbuch.io/document/384/)
+
+A working output will be made here https://github.com/TIBHannover/Fidus-Writer-Manual
+
