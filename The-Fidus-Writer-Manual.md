@@ -4,4 +4,4 @@ Sections:
 
 * Admin
 * Writing
-* Typesetting and exporting
+* Typesetting design and exporting
